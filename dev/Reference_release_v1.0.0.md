@@ -84,7 +84,7 @@
 | 潤飾既有 SOP | 正文保留僅適用桌面版 2.4.1、`Workspace Admin`、完成當日備份及「確認工作佇列為空」。依序開啟 `Batch Jobs`、點選 `Pause New Jobs`，畫面顯示 `Paused` 後才點選 `Export Log`。 |
 | 回合完成 | 聊天回合狀態為 `completed`。兩份正文各自成段，實測資訊列在正文外。 |
 
-[雙技能安裝包](../dist/Toolkit_Humanizer_Zh-TW-skills.zip) 檔案本身的 SHA-256 為 `41091a952b4774007806f4644f65a19f21e849920e310a2f924038f2ca400df6`。
+[雙技能安裝包](https://github.com/BlekZz/Toolkit_Humanizer_Zh-TW/releases/download/v1.0.0/Toolkit_Humanizer_Zh-TW-skills.zip) 檔案本身的 SHA-256 為 `41091a952b4774007806f4644f65a19f21e849920e310a2f924038f2ca400df6`。
 
 ## GitHub Release 乾淨專案重裝驗收
 
